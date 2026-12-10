@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-10-31)
+## Unreleased (2026-12-10)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`d2b50d9`](https://github.com/stdlib-js/stdlib/commit/d2b50d94c04bbd726429976f721c8acf825859a8) - **refactor:** use `constants/float64/nan` in `stats/base/dists/bradford/mean` [(#17146)](https://github.com/stdlib-js/stdlib/pull/17146) _(by Uday Gund)_
 -   [`ea33a97`](https://github.com/stdlib-js/stdlib/commit/ea33a97f17b445e4671c3e30c3680e81e411dc8f) - **docs:** update Markdown equation elements _(by stdlib-bot)_
 -   [`27b070d`](https://github.com/stdlib-js/stdlib/commit/27b070dd566f397ad5e5da2103e55906863e5b57) - **chore:** clean-up [(#15517)](https://github.com/stdlib-js/stdlib/pull/15517) _(by Philipp Burckhardt, Athan Reines)_
 -   [`5fd9c03`](https://github.com/stdlib-js/stdlib/commit/5fd9c03cdc49a648b8cd9d8463988969d9307f8b) - **test:** migrate `stats/base/dists/bradford/mean` to ULP-based assertions [(#15248)](https://github.com/stdlib-js/stdlib/pull/15248) _(by Athan Reines)_
@@ -28,10 +29,11 @@
 
 ### Contributors
 
-A total of 3 people contributed to this release. Thank you to the following contributors:
+A total of 4 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   Philipp Burckhardt
+-   Uday Gund
 -   Vishal Gaikwad
 
 </section>
